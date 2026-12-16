@@ -1,0 +1,6 @@
+{
+  "name": "Craftland AI",
+  "description": "Free Fire Craftland Map Designer and live AI gaming assistant with real-time screen analysis and Hinglish guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Isometric Craftland Voxel Cube -->
+    <!-- Top Face (Sunlit Neon Amber) -->
+    <path
+        android:fillColor="#FF9E1B"
+        android:pathData="M54,28 L76,41 L54,54 L32,41 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43,34.5 L65,47.5 M65,34.5 L43,47.5"
+        android:strokeWidth="1.2"
+        android:strokeColor="#FFE082" />
+
+    <!-- Left Face (Cyber Cyan) -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M32,41 L54,54 L54,80 L32,67 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M32,54 L54,67 M43,47.5 L43,73.5"
+        android:strokeWidth="1.2"
+        android:strokeColor="#80D8FF" />
+
+    <!-- Right Face (Electric Deep Blue) -->
+    <path
+        android:fillColor="#2979FF"
+        android:pathData="M54,54 L76,41 L76,67 L54,80 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,67 L76,54 M65,47.5 L65,73.5"
+        android:strokeWidth="1.2"
+        android:strokeColor="#82B1FF" />
+
+    <!-- Isometric Highlight Edges -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M32,41 L54,28 L76,41 M54,28 L54,54"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF" />
+
+    <!-- Tactical Target Reticles / Precision Crafting Brackets -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,37 L24,31 L30,31"
+        android:strokeWidth="2"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="square" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M84,37 L84,31 L78,31"
+        android:strokeWidth="2"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="square" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,71 L24,77 L30,77"
+        android:strokeWidth="2"
+        android:strokeColor="#FF9E1B"
+        android:strokeLineCap="square" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M84,71 L84,77 L78,77"
+        android:strokeWidth="2"
+        android:strokeColor="#FF9E1B"
+        android:strokeLineCap="square" />
+
+    <!-- Top Floating AI Indicator Beacon -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,17 L57.5,21.5 L54,26 L50.5,21.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,19 L55.5,21.5 L54,24 L52.5,21.5 Z" />
+
+    <!-- Central Focus Laser Crosshair -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,50 L54,58 M50,54 L58,54"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF" />
+</vector>
